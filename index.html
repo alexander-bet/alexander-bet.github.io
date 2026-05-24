@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexander Bet — Full-Stack Developer</title>
+  <meta name="description" content="Full-stack developer specializing in PHP, JavaScript, Laravel and WordPress.">
+
+  <!-- OpenGraph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Alexander Bet — Full-Stack Developer">
+  <meta property="og:description" content="Full-stack developer specializing in PHP, JavaScript, Laravel and WordPress. Fluent in English, Arabic and Russian.">
+  <meta property="og:url"         content="https://alexander-bet.github.io/">
+  <meta property="og:image"       content="https://alexander-bet.github.io/my-avatar.png">
+  <meta property="og:locale"      content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="ar_SA">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Alexander Bet — Full-Stack Developer">
+  <meta name="twitter:description" content="Full-stack developer specializing in PHP, JavaScript, Laravel and WordPress. Fluent in English, Arabic and Russian.">
+  <meta name="twitter:image"       content="https://alexander-bet.github.io/my-avatar.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">AB</a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about"        data-en="About"        data-ru="Обо мне"    data-ar="نبذة">About</a></li>
+        <li><a href="#stack"        data-en="Stack"        data-ru="Стек"       data-ar="التقنيات">Stack</a></li>
+        <li><a href="#projects"     data-en="Projects"     data-ru="Проекты"    data-ar="المشاريع">Projects</a></li>
+        <li><a href="#certificates" data-en="Certificates" data-ru="Сертификаты" data-ar="الشهادات">Certificates</a></li>
+        <li><a href="#contact"      data-en="Contact"      data-ru="Контакт"    data-ar="تواصل">Contact</a></li>
+      </ul>
+      <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
+        <button class="lang-btn is-active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+      </div>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero__pattern"></div>
+    <div class="hero__glow"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow"
+           data-en="Full-Stack Developer"
+           data-ru="Фулстек-разработчик"
+           data-ar="مطوّر ويب متكامل">Full-Stack Developer</p>
+        <h1 class="hero__name">Alexander Bet</h1>
+        <p class="hero__stack">PHP &middot; JavaScript &middot; Laravel &middot; WordPress</p>
+        <p class="hero__desc"
+           data-en="I build web platforms — from architecture to deployment. Fluent in English, Arabic and Russian."
+           data-ru="Строю веб-платформы — от архитектуры до деплоя. Владею английским, арабским и русским."
+           data-ar="أبني منصات ويب — من الهندسة إلى النشر. أتقن الإنجليزية والعربية والروسية.">
+          I build web platforms — from architecture to deployment. Fluent in English, Arabic and Russian.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary"
+             data-en="View Projects" data-ru="Проекты" data-ar="عرض المشاريع">View Projects</a>
+          <a href="#contact" class="btn btn--outline"
+             data-en="Contact Me" data-ru="Написать" data-ar="تواصل معي">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero__avatar-wrap">
+        <img src="my-avatar.png" alt="Alexander Bet" class="hero__avatar">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title"
+          data-en="About" data-ru="Обо мне" data-ar="نبذة عني">About</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p data-en="I'm a full-stack developer specializing in PHP and JavaScript. I design and build web platforms on Laravel — custom architecture, multilingual support, REST APIs, Docker environments — and develop WordPress solutions: custom themes and plugins from scratch."
+             data-ru="Фулстек-разработчик, специализируюсь на PHP и JavaScript. Проектирую и строю веб-платформы на Laravel — кастомная архитектура, мультиязычность, REST API, Docker-окружения — и разрабатываю WordPress-решения: кастомные темы и плагины с нуля."
+             data-ar="أنا مطوّر ويب متكامل متخصص في PHP وJavaScript. أصمّم وأبني منصات على Laravel — هندسة مخصصة، ودعم متعدد اللغات، وREST APIs، وبيئات Docker — وأطوّر حلول WordPress: قوالب وإضافات مخصصة من الصفر.">
+            I'm a full-stack developer specializing in PHP and JavaScript. I design and build web platforms on Laravel — custom architecture, multilingual support, REST APIs, Docker environments — and develop WordPress solutions: custom themes and plugins from scratch.
+          </p>
+          <p data-en="My background in Oriental Studies gives me a practical edge: I work fluently in English and Arabic, which directly shapes my approach to internationalization and multilingual projects."
+             data-ru="Образование востоковеда даёт практическое преимущество: свободно работаю на английском и арабском, что напрямую влияет на мой подход к интернационализации и мультиязычным проектам."
+             data-ar="خلفيتي في الدراسات الشرقية تمنحني ميزة عملية: أعمل بطلاقة بالإنجليزية والعربية، مما يؤثر مباشرةً على أسلوبي في تطوير المشاريع متعددة اللغات.">
+            My background in Oriental Studies gives me a practical edge: I work fluently in English and Arabic, which directly shapes my approach to internationalization and multilingual projects.
+          </p>
+          <p data-en="Alongside client work, I founded and developed ArabicLang.online — an EdTech platform for Arabic language learning."
+             data-ru="Параллельно с клиентскими проектами основал и разработал ArabicLang.online — EdTech-платформу для изучения арабского языка."
+             data-ar="إلى جانب مشاريع العملاء، أسستُ وطوّرتُ ArabicLang.online — منصة تعليمية إلكترونية لتعلّم اللغة العربية.">
+            Alongside client work, I founded and developed ArabicLang.online — an EdTech platform for Arabic language learning.
+          </p>
+        </div>
+        <div class="about__highlights">
+          <div class="highlight-card">
+            <span class="highlight-card__num">8+</span>
+            <span class="highlight-card__label"
+                  data-en="Years of experience" data-ru="Лет опыта" data-ar="سنوات من الخبرة">Years of experience</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-card__num">12+</span>
+            <span class="highlight-card__label"
+                  data-en="Technologies" data-ru="Технологий" data-ar="تقنية">Technologies</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-card__num">3</span>
+            <span class="highlight-card__label"
+                  data-en="Communication languages" data-ru="Языка коммуникации" data-ar="لغات تواصل">Communication languages</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="section section--alt" id="stack">
+    <div class="container">
+      <h2 class="section__title"
+          data-en="Tech Stack" data-ru="Стек технологий" data-ar="التقنيات المستخدمة">Tech Stack</h2>
+      <div class="stack__grid" id="stackGrid"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section__title"
+          data-en="Projects" data-ru="Проекты" data-ar="المشاريع">Projects</h2>
+      <div class="projects__grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="section section--alt" id="certificates">
+    <div class="container">
+      <h2 class="section__title"
+          data-en="Certificates" data-ru="Сертификаты" data-ar="الشهادات">Certificates</h2>
+      <div class="certs__grid" id="certsGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container contact__inner">
+      <h2 class="section__title"
+          data-en="Get in Touch" data-ru="Связаться" data-ar="تواصل معي">Get in Touch</h2>
+      <p class="contact__sub"
+         data-en="Open to new projects and collaborations."
+         data-ru="Открыт к новым проектам и сотрудничеству."
+         data-ar="أرحّب بالمشاريع الجديدة والتعاون.">
+        Open to new projects and collaborations.
+      </p>
+      <a href="https://t.me/alexbetweb" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.941z"/>
+        </svg>
+        Telegram: @alexbetweb
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2025 Alexander Bet</p>
+      <a href="https://github.com/alexander-bet" target="_blank" rel="noopener" class="footer__gh">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+        </svg>
+        GitHub
+      </a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lightbox__prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+    <button class="lightbox__next" id="lbNext" aria-label="Next">&#8250;</button>
+    <div class="lightbox__content">
+      <img src="data:," alt="" id="lbImg">
+      <p class="lightbox__caption" id="lbCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
